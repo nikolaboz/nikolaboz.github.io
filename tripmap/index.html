@@ -7,7 +7,7 @@
   <meta name="description" content="TripMap is a free Mac app that turns your trips into print-quality travel posters, exported as vector PDFs.">
   <meta property="og:title" content="TripMap: travel posters from your trips">
   <meta property="og:description" content="Add your stops, say how you traveled, and export a print-ready vector PDF.">
-  <meta property="og:image" content="https://nikola.bozinovic.org/tripmap/pacific-rim.jpg">
+  <meta property="og:image" content="https://nikolaboz.github.io/tripmap/pacific-rim.jpg">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -19,7 +19,7 @@
   </header>
 
   <main class="wrap">
-    <section class="hero">
+    <section class="hero wide">
       <div>
         <h1>TripMap</h1>
         <p class="lead">Print-quality travel posters from your trips. Add your stops, say how you traveled between them, and export a vector PDF ready to print and frame.</p>
@@ -27,8 +27,18 @@
         <p class="fine">Free · Macs with Apple Silicon (M1 or later) · signed and notarized by Apple<br>
           <a href="https://github.com/nikolaboz/tripmap-releases/releases">Version history</a></p>
       </div>
-      <img src="pacific-rim.jpg" alt="A TripMap poster: flights around the Pacific Rim, with inset maps of Japan and New Zealand" width="1600" height="1600">
+      <img src="pacific-rim.jpg" alt="A TripMap poster: flights around the Pacific Rim, with inset maps of Japan, Hokkaido and New Zealand" width="2400" height="1600">
     </section>
+
+    <h2>New in 0.5</h2>
+    <ul class="features">
+      <li><strong>Trains on real tracks.</strong> Train legs can follow the actual railway instead of an arc.</li>
+      <li><strong>Buses.</strong> They follow the roads and get their own line style.</li>
+      <li><strong>Flew in from, flew home to.</strong> A short fading arc points toward where you came from, without changing the map's framing.</li>
+      <li><strong>More names on the map.</strong> Add states and provinces in large countries, and other cities; you choose how many.</li>
+      <li><strong>A closer look.</strong> Magnify the poster up to 400% to place labels precisely.</li>
+      <li><strong>Dragging fixed.</strong> Labels follow the mouse exactly again. If you have 0.4.1, it's worth updating.</li>
+    </ul>
 
     <h2>Why I built it</h2>
     <p>I wanted posters of our trips for the wall, and existing tools kept getting in the way: flights across the Pacific were drawn the long way round over the Atlantic, labels landed in the wrong place, and one trip couldn't mix a road trip with flights.</p>
@@ -36,25 +46,26 @@
     <h2>What it does</h2>
     <ul class="features">
       <li><strong>Routes that make sense.</strong> The map centers on your trip, so Tokyo to San Francisco crosses the Pacific.</li>
-      <li><strong>A line for each way you traveled.</strong> Flights are smooth arcs you can reshape by dragging; drives follow real roads; trains, ferries and walks get their own styles.</li>
+      <li><strong>A line for each way you traveled.</strong> Flights are smooth arcs you can reshape by dragging; drives and buses follow real roads; trains follow real tracks; ferries and walks get their own styles.</li>
       <li><strong>Labels where you want them.</strong> Drag any place name, and add your own text anywhere on the map.</li>
-      <li><strong>Inset maps.</strong> Zoom in on a busy region, like Japan or New Zealand, in its own framed map.</li>
+      <li><strong>Inset maps.</strong> Zoom in on a busy region, like Japan or New Zealand, in its own framed map, or put one inset inside another.</li>
       <li><strong>Detailed maps.</strong> Switch any map or inset to OpenStreetMap detail: real coastlines, towns, lakes, rivers and roads, in the poster's colors.</li>
       <li><strong>Your trips on every Mac.</strong> Keep them in an iCloud Drive folder; changes made on another Mac show up automatically.</li>
       <li><strong>Print sizes up to 48×72"</strong>, plus A-series, exported as a vector PDF that stays sharp at any size.</li>
     </ul>
 
-    <h2>Install</h2>
+    <h2 id="install">Install</h2>
     <ol class="steps">
       <li>Download the app and open the downloaded file.</li>
       <li>Drag TripMap into Applications.</li>
-      <li>Open it. macOS asks whether to open an app downloaded from the internet: click <strong>Open</strong>.</li>
+      <li>Open it. macOS asks whether to open an app downloaded from the internet: click <strong>Open</strong>. It then asks to use your Documents folder, where your trips are saved: click <strong>Allow</strong>.</li>
     </ol>
+    <p>Updating? Quit TripMap, then do the same and replace the old version. Your trips stay where they are.</p>
   </main>
 
   <footer class="site">
     <div class="wrap">
-      Map data © Natural Earth and © OpenStreetMap contributors. Place search by Photon, driving routes by OSRM.
+      Map data © Natural Earth and © OpenStreetMap contributors. Place search by Photon, drive and bus routes by OSRM, train routes by BRouter. Detailed maps by OpenFreeMap, © OpenMapTiles.
     </div>
   </footer>
 </body>
