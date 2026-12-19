@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TripMap: travel posters from your trips</title>
-  <meta name="description" content="TripMap is a free Mac app that turns your trips into print-quality travel posters, exported as vector PDFs.">
+  <meta name="description" content="TripMap is a free Mac app that turns your trips into print-quality travel posters, exported as vector PDFs, and into web pages with your photos.">
   <meta property="og:title" content="TripMap: travel posters from your trips">
-  <meta property="og:description" content="Add your stops, say how you traveled, and export a print-ready vector PDF.">
+  <meta property="og:description" content="Add your stops, say how you traveled, and export a print-ready vector PDF, or a web page with your photos.">
   <meta property="og:image" content="https://nikolaboz.github.io/tripmap/pacific-rim.jpg">
   <link rel="stylesheet" href="../style.css">
 </head>
@@ -22,13 +22,30 @@
     <section class="hero wide">
       <div>
         <h1>TripMap</h1>
-        <p class="lead">Print-quality travel posters from your trips. Add your stops, say how you traveled between them, and export a vector PDF ready to print and frame.</p>
+        <p class="lead">Print-quality travel posters from your trips. Add your stops, say how you traveled between them, and export a vector PDF ready to print and frame. Add a few photos, and share the trip as a web page too.</p>
         <a class="button" href="https://github.com/nikolaboz/tripmap-releases/releases/latest/download/TripMap-arm64.dmg">Download for Mac</a>
         <p class="fine">Free · Macs with Apple Silicon (M1 or later) · signed and notarized by Apple<br>
           <a href="https://github.com/nikolaboz/tripmap-releases/releases">Version history</a></p>
       </div>
       <img src="pacific-rim.jpg" alt="A TripMap poster: flights around the Pacific Rim, with inset maps of Japan, Hokkaido and New Zealand" width="2400" height="1600">
     </section>
+
+    <h2>New in 0.11</h2>
+    <ul class="features">
+      <li><strong>Photos.</strong> Drop or paste a few photos per place, from Photos, Finder or Messages. Each one finds its stop, or its spot along a drive, from the location inside it. Show them as small markers, rounded thumbnails, or behind the place's name, and point at one for a preview.</li>
+      <li><strong>Prints stay clean.</strong> Photos never appear in a PDF or PNG.</li>
+    </ul>
+    <p><img src="photos.jpg" alt="TripMap's Photos tab next to a poster of Maui with small photo thumbnails, and a larger preview of a sunset photo" width="1600" height="1000" loading="lazy"></p>
+    <ul class="features">
+      <li><strong>Share it as a web page.</strong> Export the poster with its photos as a folder any web host can serve: click a photo to see it large with its place and date, zoom into the map, and browse all photos in a strip along the bottom. The photos in it carry no location data.</li>
+    </ul>
+    <p><img src="web-page.jpg" alt="An exported web page: the Maui poster with clickable photos, a zoom control on the right and a strip of photos along the bottom" width="1600" height="1000" loading="lazy"></p>
+    <p><img src="photo-viewer.jpg" alt="The web page's full-size photo view: a sunrise above the clouds, with its caption, date and arrows to the next photo" width="1600" height="1000" loading="lazy"></p>
+    <ul class="features">
+      <li><strong>Move a place.</strong> Drag a pin to where the place really is, on the main map or in an inset.</li>
+      <li><strong>Ferries and boats.</strong> Lead a ferry or boat line around headlands with points you drag in, so it keeps to the water. Chartered boats get their own line.</li>
+      <li><strong>Flights in and out on insets.</strong> An inset with the first or last stop can show the flight home too, shaped on its own.</li>
+    </ul>
 
     <h2>New in 0.10</h2>
     <ul class="features">
@@ -82,7 +99,8 @@
     <h2>What it does</h2>
     <ul class="features">
       <li><strong>Routes that make sense.</strong> The map centers on your trip, so Tokyo to San Francisco crosses the Pacific.</li>
-      <li><strong>A line for each way you traveled.</strong> Flights are smooth arcs you can reshape by dragging; drives and buses follow real roads; trains follow real tracks; bike rides follow bike-friendly roads and paths; ferries and walks get their own styles.</li>
+      <li><strong>A line for each way you traveled.</strong> Flights are smooth arcs you can reshape by dragging; drives and buses follow real roads; trains follow real tracks; bike rides follow bike-friendly roads and paths; ferries, boats and walks get their own styles.</li>
+      <li><strong>Photos and a web page.</strong> Add a few photos per place and share the trip as a web page with clickable photos.</li>
       <li><strong>In and out.</strong> A short fading arc can point to where you flew in from or home to, without changing the map's framing.</li>
       <li><strong>Labels where you want them.</strong> Drag any place name, magnify the poster up to 600% to place it precisely, and add your own text anywhere on the map.</li>
       <li><strong>Twelve color schemes</strong>, from soft pastels to dark Midnight and Charcoal.</li>
